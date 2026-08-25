@@ -35,7 +35,7 @@ As of Aug 2025, ProxSpace has not been updated and will give an error when tryin
 
 ### Flipper Zero
 [Application repository](https://github.com/RfidResearchGroup/Proxmark5_FlipperZero_FAP)
-[Limerx's fork of the Flipper Zero FAP](https://github.com/limerx/Proxmark5_FlipperZero_FAP) - Status: experimental. Requires a matching PM5 firmware built with CEP enabled (see companion branch below). 
+[Limerx's fork of the Flipper Zero FAP](https://github.com/limerx/Proxmark5_FlipperZero_FAP) - Status: experimental. Requires a matching PM5 firmware built with CEP enabled. 
 
 ### Proxmark 5 Developer notes
 [Development notes](https://github.com/RfidResearchGroup/proxmark3/blob/master/doc/md/Development/Proxmark5.md)
